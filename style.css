@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+:root {
+  --primary: #e2136e;
+  --secondary: #f3faff;
+  --accent: #6a1b9a;
+  --dark: #1a1a2e;
+  --light: #f8f9fa;
+}
+
+/* ---------- Body ---------- */
+body {
+  background: linear-gradient(135deg, #f5f7fa 0%, #e4edf5 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 30px;
+}
+
+/* ---------- Form ---------- */
+.id-form {
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  margin-bottom: 25px;
+  max-width: 420px;
+  width: 100%;
+}
+
+.id-form h1 {
+  color: var(--primary);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.id-form label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+  color: var(--dark);
+}
+
+.id-form input,
+.id-form select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 0.95rem;
+}
+
+.id-form input:focus,
+.id-form select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 5px rgba(226, 19, 110, 0.3);
+}
+
+/* ---------- Button ---------- */
+button,
+#printID {
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #fff;
+  background: linear-gradient(135deg, var(--accent), var(--primary));
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  margin-top: 18px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover,
+#printID:hover {
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  transform: scale(1.05);
+}
+
+/* ---------- ID Card ---------- */
+.id-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  width: 350px;
+  padding: 25px 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.id-card .id-header,
+.id-card .id-footer {
+  background: linear-gradient(to right, var(--primary), var(--accent));
+  color: #fff;
+  padding: 8px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.id-card img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid transparent;
+  background: linear-gradient(to right, var(--primary), var(--accent));
+  margin-bottom: 15px;
+}
+
+.id-card h2 {
+  font-size: 1.5rem;
+  color: var(--dark);
+  margin-bottom: 6px; 
+  font-weight: 700;
+}
+
+.id-card p {
+  font-size: 1rem;
+  color: #444;
+  margin: 5px 0;
+}
+
+/* ---------- Print Mode ---------- */
+@media print {
+  @page {
+    margin: 0;
+  }
+  .id-form,
+  #printID {
+    display: none;
+  }
+  body {
+    background: #fff;
+  }
+  .id-card {
+    box-shadow: none;
+    border: 1px solid #ccc;
+  }
+}
