@@ -18,34 +18,33 @@ Create your student ID in seconds — simple, smart, and ready to print. This we
 - **Department**  
 - **University**  
 - **Session**  
-- **Photo**  
+- **Photo Upload**  
 
 ---
-
+[![Student ID Card Generator Screenshot](img1.png
+)](https://rony7s.github.io/StudentIdCardGenerator)
 ## 🛠 Tech Stack  
 - HTML5  
 - CSS3  
 - JavaScript  
 
 ---
-
-## 📂 Project Files 
-
+ 
 ## 📂 Project Structure
 
 ```bash
-student-id-card-generator/
+StudentIdCardGenerator/
 │
-├── index.html          # Main HTML file
-├── style.css           # Custom styling for form and ID card
-├── javascript.js       # Logic to generate and display the ID card
-└── README.md           # Project overview and instructions
+├── index.html 
+├── style.css  
+├── javascript.js   
+└── README.md    
 ```
 
 ```bash
 # 🚀 Getting Started
-git clone https://github.com/your-username/student-id-card-generator.git
-cd student-id-card-generator
+git clone https://github.com/rony7s/StudentIdCardGenerator.git
+cd StudentIdCardGenerator
 
 ```
 
