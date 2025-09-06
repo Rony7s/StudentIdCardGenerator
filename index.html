@@ -1,60 +1,72 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Student ID Card Generator</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
-  <div class="id-form">
-    <h1>Student ID Card Generator</h1>
-    <label for="photo">Student Photo:</label>
-    <input type="file" id="photo" accept="image/*">
 
-    <label for="name">Full Name:</label>
-    <input type="text" id="name" placeholder="Rony Ahmmed">
+  <div class="container">
+    <!-- Form Section -->
+    <div class="id-form">
+      <h1>Student ID Card Generator</h1>
 
-    <label for="id">Student ID:</label>
-    <input type="text" id="id" placeholder="2002035">
+      <label for="photo">Upload Student Photo:</label>
+      <input type="file" id="photo" accept="image/*" />
 
-    <label for="department">Department:</label>
-    <input type="text" id="department" placeholder="B.Sc(Engg) Educational Technology And Engineering">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" placeholder="e.g., Md. Rony Ahmmed Shah" />
 
-    <label for="university">University:</label>
-    <input type="text" id="university" placeholder="University of Frontier Technology Bangladesh (UFTB)">
+      <label for="id">Student ID:</label>
+      <input type="text" id="id" placeholder="e.g., 2002035" />
 
-    <label for="session">Session:</label>
-    <select id="session">
-      <option>2020-21</option>
-      <option>2021-22</option>
-      <option>2022-23</option>
-      <option>2023-24</option>
-      <option>2024-25</option>
-      <option>2025-26</option>
-    </select>
-    
-    <button onclick="generateID()">Generate ID Card</button>
-  </div>
+      <label for="department">Department:</label>
+      <input type="text" id="department" placeholder="e.g., B.Sc(Engg) Educational Technology And Engineering" />
 
-  <div class="id-card" id="idCard" style="display: none;">
-    <div class="id-header">
-      <h3 id="idUniversity">University Name</h3>
+      <label for="university">University Name:</label>
+      <input type="text" id="university" placeholder="e.g., University of Frontier Technology Bangladesh (UFTB)" />
+
+      <label for="session">Session:</label>
+      <select id="session">
+        <option value="" disabled selected>Select session</option>
+        <option>2020-21</option>
+        <option>2021-22</option>
+        <option>2022-23</option>
+        <option>2023-24</option>
+        <option>2024-25</option>
+        <option>2025-26</option>
+      </select>
+
+      <button onclick="generateID()">Generate ID Card</button>
     </div>
-    <div class="id-body" style="margin: 10px;">
-        <img id="idPhoto" src="" alt="Student Photo">
+
+    <!-- ID Card Display Section -->
+    <div class="id-card" id="idCard" style="display: none;">
+      <div class="id-header">
+        <h3 id="idUniversity">University Name</h3>
+      </div>
+
+      <div class="id-body">
+        <img id="idPhoto" src="" alt="Student Photo" />
         <h2 id="idName">Full Name</h2>
-        <p><span>ID:</span> <span id="idNumber"></span></p>
-        <p><span>Department of </span> <span id="idDept"></span></p>
-        <p><span>Session:</span> <span id="idSession"></span></p>
+        <p><strong>ID:</strong> <span id="idNumber"></span></p>
+        <p><strong>Department of</strong> <span id="idDept"></span></p>
+        <p><strong>Session:</strong> <span id="idSession"></span></p>
+      </div>
+
+      <div class="id-footer">
+        <p style="color:white">This card is property of the University. If found, please return to the university.</p>
+      </div>
+
+      <button id="printID" onclick="window.print()">Print ID Card</button>
     </div>
-    
-    <div class="id-footer">
-      <h5>This card is property of Universty. If found please return to the university</h5>
-    </div>
-    <button id="printID" onclick="window.print()">Print ID Card</button>
   </div>
 
   <script src="javascript.js"></script>
 </body>
+
 </html>
